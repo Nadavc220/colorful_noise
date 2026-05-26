@@ -5,7 +5,7 @@
 
 <p align='center'>
 <a href="https://nadavc220.github.io/colorful-noise/"><img src="https://img.shields.io/static/v1?label=Project&message=Website&color=blue"></a>
-<a href="https://www.youtube.com/watch?v=WNRcC-fLXq8"><img src="https://img.shields.io/static/v1?label=YouTube&message=Video&color=orange"></a>
+<a href="https://youtu.be/6HpK2lZfnU0"><img src="https://img.shields.io/static/v1?label=YouTube&message=Video&color=orange"></a>
 <a href="https://arxiv.org/abs/2605.00548"><img src="https://img.shields.io/badge/arXiv-2605.00548-b31b1b.svg"></a>
 <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-Red?logo=pytorch"></a>
 </p>
