@@ -18,13 +18,14 @@ This is the official repository of the paper "Colorful-Noise: Training-Free Low-
 <br>
 
 # Updates
+[2026 Dec] Evaluation sketches are now available through the project page. <BR>
 [2026 May] Colorful-Noise code is officially released!<BR>
 [2026 April] Colorful-Noise is accepted to SIGGRAPH 2026!<BR>
 
 ### TODOs
 - [ x ] Upload Masked Noise Code
 - [ x ] Upload Wavelets Code
-- [_x_] Upload more hand-drawn sketches
+- [ x ] Upload more hand-drawn sketches
 - [ -- ] Upload Flux Code
 
 <br>
