@@ -24,7 +24,7 @@ This is the official repository of the paper "Colorful-Noise: Training-Free Low-
 ### TODOs
 - [ x ] Upload Masked Noise Code
 - [ x ] Upload Wavelets Code
-- [ -- ] Upload more hand-drawn sketches
+- [_x_] Upload more hand-drawn sketches
 - [ -- ] Upload Flux Code
 
 <br>
@@ -71,14 +71,20 @@ python sdxl_wavelets.py --input_image inputs/savana.png --prompt "A photo of gir
 # Bibtex
 If you found this project helpful in your research, please consider citing our paper.
 ```
-@misc{cohen2026colorfulnoise,
-      title={Colorful-Noise: Training-Free Low-Frequency Noise Manipulation for Color-Based Conditional Image Generation}, 
-      author={Nadav Z. Cohen and Ofir Abramovich and Ariel Shamir},
-      year={2026},
-      eprint={2605.00548},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      doi={https://doi.org/10.1145/3799902.3811104},
-      url={https://arxiv.org/abs/2605.00548}, 
+@inproceedings{10.1145/3799902.3811104,
+author = {Z. Cohen, Nadav and Abramovich, Ofir and Shamir, Ariel},
+title = {Colorful-Noise: Training-Free Low-Frequency Noise Manipulation for Color-Based Conditional Image Generation},
+year = {2026},
+isbn = {9798400725548},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3799902.3811104},
+doi = {10.1145/3799902.3811104},
+booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers},
+articleno = {104},
+numpages = {11},
+keywords = {Image and Video Generation, Generative AI, Stylization, Color Processing, Deep Learning, Machine Learning},
+location = {Los Angeles, CA, USA},
+series = {SIGGRAPH Conference Papers '26}
 }
 ```
